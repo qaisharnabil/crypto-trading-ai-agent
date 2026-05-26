@@ -1,0 +1,9 @@
+ccxt==4.3.95
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+feedparser>=6.0.0
+yfinance>=0.2.36
+python-telegram-bot>=20.0
+colorama>=0.4.6
+ta>=0.11.0
